@@ -2,7 +2,7 @@
   "profile_id": "wfz2In0AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=wfz2In0AAAAJ",
   "name": "Dr. T. K. Das Principal Scientist &Professor FNASc FNAAS FISA FISWS FSPPS Gold Medal (ISA & ISWS)",
-  "citations": 8926,
+  "citations": 8939,
   "h_index": 47,
   "i10_index": 171,
   "publication_count": 100,
@@ -37,7 +37,7 @@
       "authors": "P Govindasamy, SK Muthusamy, M Bagavathiannan, J Mowrer, ...",
       "venue": "Frontiers in Plant Science 14, 1121073, 2023",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:hXZnTIgIr50C",
-      "citations": 693
+      "citations": 696
     },
     {
       "title": "Mechanisms of allelopathic interactions for sustainable weed management",
@@ -45,7 +45,7 @@
       "authors": "Choudhary, C.S., Behera, B., Raza, Md. B., Mrunalini, K., Bhoi, T.K., Lal, M ...",
       "venue": "Rhizosphere 25, 100667, 2023",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:p-HGrieyzrAC",
-      "citations": 87
+      "citations": 88
     },
     {
       "title": "Application of X-ray computed tomography in soil and plant - a review",
@@ -213,7 +213,7 @@
       "authors": "R Kaur, TK Das*, T Banerjee, R Raj, R Singh, S Sen",
       "venue": "Scientia Horticulturae 270, 109456, 2020",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:mgoTDWlsYNUC",
-      "citations": 35
+      "citations": 36
     },
     {
       "title": "Modeling the temporal distribution of water, ammonium-N, and nitrate-N in the root zone of wheat using HYDRUS-2D under conservation agriculture",
@@ -469,7 +469,7 @@
       "authors": "TK Das, AR Sharma, DS Rana, T Paul",
       "venue": "Modern Concepts of Agronomy. DS Rana, PK Ghosh, YS Shivay, G Singh (eds), 62-86, 2016",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:JdL-Xu2nR38C",
-      "citations": 205
+      "citations": 207
     },
     {
       "title": "Energy auditing of a maize–wheat–greengram cropping system under conventional and conservation agriculture in irrigated north-western Indo-Gangetic Plains",
@@ -741,7 +741,7 @@
       "authors": "TK Das",
       "venue": "Jain Brothers Publishers, New Delhi. 901p, 2008",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:e84hm74t-eoC",
-      "citations": 377
+      "citations": 378
     },
     {
       "title": "Integrated weed management for system productivity and economics in soybean (Glycine max)-wheat (Triticum aestivum) system",
@@ -808,6 +808,6 @@
       "citations": 26
     }
   ],
-  "updated_at": "2026-12-02T21:17:03+00:00",
+  "updated_at": "2026-12-04T00:51:14+00:00",
   "source": "SerpApi Google Scholar Author API"
 }
