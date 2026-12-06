@@ -2,7 +2,7 @@
   "profile_id": "wfz2In0AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=wfz2In0AAAAJ",
   "name": "Dr. T. K. Das Principal Scientist &Professor FNASc FNAAS FISA FISWS FSPPS Gold Medal (ISA & ISWS)",
-  "citations": 8939,
+  "citations": 8941,
   "h_index": 47,
   "i10_index": 171,
   "publication_count": 100,
@@ -117,7 +117,7 @@
       "authors": "Varatharajan T, Dass A., Choudhary, A.K., S. Sudhishri, Pooniya, V., Das, T ...",
       "venue": "Frontiers in Plant Science, https://doi.org/10.3389/fpls.2022.97556, 2022",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:rDsFeusoTZkC",
-      "citations": 48
+      "citations": 49
     },
     {
       "title": "Recycling of silicon-rich agro-wastes by their combined application with phosphate solubilizing microbe to solubilize the native soil phosphorus in a sub-tropical Alfisol",
@@ -448,14 +448,6 @@
       "citations": 28
     },
     {
-      "title": "Nitrogen effects on productivity and soil properties in conventional and zero tilled wheat with different residue management",
-      "year": "2017",
-      "authors": "CP Nath, TK Das, R Bhattacharyya, H Pathak, S Paul, D Chakraborty, ...",
-      "venue": "Proceedings National Academy of Sciences,India,B:Biological Sci., 1-13, 2017",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:8VtEwCQfWZkC",
-      "citations": 24
-    },
-    {
       "title": "Mitigation of greenhouse gas emission from rice–wheat system of the Indo-Gangetic plains: Through tillage, irrigation and fertilizer management",
       "year": "2016",
       "authors": "DK Gupta, A Bhatia, A Kumar, TK Das, N Jain, R Tomer, SK Malyan, ...",
@@ -720,6 +712,14 @@
       "citations": 28
     },
     {
+      "title": "Carry-over effect of metribuzin applied to soybean (Glycine max) on weeds and wheat (Triticum aestivum) under zero and conventional tillage",
+      "year": "2011",
+      "authors": "MD Tuti, TK Das",
+      "venue": "Indian Journal of Agronomy 56 (2), 121-126, 2011",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:0CzhzZyukY4C",
+      "citations": 25
+    },
+    {
       "title": "Herbicide efficacy and non-target toxicity in highland rainfed maize of Eastern Ethiopia",
       "year": "2010",
       "authors": "TK Das, PK Sakhuja, H Zelleke",
@@ -808,6 +808,6 @@
       "citations": 26
     }
   ],
-  "updated_at": "2026-12-05T07:20:14+00:00",
+  "updated_at": "2026-12-06T07:06:52+00:00",
   "source": "SerpApi Google Scholar Author API"
 }
