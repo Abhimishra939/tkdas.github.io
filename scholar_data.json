@@ -2,7 +2,7 @@
   "profile_id": "wfz2In0AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=wfz2In0AAAAJ",
   "name": "Dr. T. K. Das Principal Scientist &Professor FNASc FNAAS FISA FISWS FSPPS Gold Medal (ISA & ISWS)",
-  "citations": 8941,
+  "citations": 8949,
   "h_index": 47,
   "i10_index": 171,
   "publication_count": 100,
@@ -37,7 +37,7 @@
       "authors": "P Govindasamy, SK Muthusamy, M Bagavathiannan, J Mowrer, ...",
       "venue": "Frontiers in Plant Science 14, 1121073, 2023",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:hXZnTIgIr50C",
-      "citations": 696
+      "citations": 698
     },
     {
       "title": "Mechanisms of allelopathic interactions for sustainable weed management",
@@ -61,7 +61,7 @@
       "authors": "N Biswakarma, V Pooniya, RR Zhiipao, D Kumar, YS Shivay, TK Das, ...",
       "venue": "Agriculture, Ecosystems & Environment 357, 108675, 2023",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:ef2wPL15CskC",
-      "citations": 41
+      "citations": 42
     },
     {
       "title": "Effect of nano-urea and herbicides on yield and yield attributes of wheat (Triticum aestivum)",
@@ -317,7 +317,7 @@
       "authors": "TK Das,YS Saharawat, R Bhattacharyya, S Sudhishri, KK Bandyopadhyay, AR ...",
       "venue": "Field Crops Research 215, 222-231, 2018",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:uWy0R8PweswC",
-      "citations": 202
+      "citations": 203
     },
     {
       "title": "Impacts of tillage and herbicide mixture on weed interference, agronomic productivity and profitability of a maize – wheat system in the North-western Indo-Gangetic Plains",
@@ -453,7 +453,7 @@
       "authors": "DK Gupta, A Bhatia, A Kumar, TK Das, N Jain, R Tomer, SK Malyan, ...",
       "venue": "Agriculture Ecosystems & Environment 230, 1-9, 2016",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:RtRctb2lSbAC",
-      "citations": 252
+      "citations": 254
     },
     {
       "title": "Conservation agriculture",
@@ -461,7 +461,7 @@
       "authors": "TK Das, AR Sharma, DS Rana, T Paul",
       "venue": "Modern Concepts of Agronomy. DS Rana, PK Ghosh, YS Shivay, G Singh (eds), 62-86, 2016",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:JdL-Xu2nR38C",
-      "citations": 207
+      "citations": 205
     },
     {
       "title": "Energy auditing of a maize–wheat–greengram cropping system under conventional and conservation agriculture in irrigated north-western Indo-Gangetic Plains",
@@ -808,6 +808,6 @@
       "citations": 26
     }
   ],
-  "updated_at": "2026-12-06T07:06:52+00:00",
+  "updated_at": "2026-12-07T07:43:24+00:00",
   "source": "SerpApi Google Scholar Author API"
 }
