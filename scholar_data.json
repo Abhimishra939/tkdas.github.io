@@ -2,7 +2,7 @@
   "profile_id": "wfz2In0AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=wfz2In0AAAAJ",
   "name": "Dr. T. K. Das Principal Scientist &Professor FNASc FNAAS FISA FISWS FSPPS Gold Medal (ISA & ISWS)",
-  "citations": 8949,
+  "citations": 8956,
   "h_index": 47,
   "i10_index": 171,
   "publication_count": 100,
@@ -21,7 +21,7 @@
       "authors": "Das,T.K., Behera,B., Nath,C.P., Ghosh,S., Sen,S., Raj,R., Ghosh,Sonaka ...",
       "venue": "Crop Protection 181, 106691, 2024",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:KKBjqD86ppkC",
-      "citations": 101
+      "citations": 102
     },
     {
       "title": "Modeling maize growth and nitrogen dynamics using CERES-Maize (DSSAT) under diverse nitrogen management options in a conservation agriculture-based maize-wheat system",
@@ -37,7 +37,7 @@
       "authors": "P Govindasamy, SK Muthusamy, M Bagavathiannan, J Mowrer, ...",
       "venue": "Frontiers in Plant Science 14, 1121073, 2023",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:hXZnTIgIr50C",
-      "citations": 698
+      "citations": 700
     },
     {
       "title": "Mechanisms of allelopathic interactions for sustainable weed management",
@@ -117,7 +117,7 @@
       "authors": "Varatharajan T, Dass A., Choudhary, A.K., S. Sudhishri, Pooniya, V., Das, T ...",
       "venue": "Frontiers in Plant Science, https://doi.org/10.3389/fpls.2022.97556, 2022",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:rDsFeusoTZkC",
-      "citations": 49
+      "citations": 50
     },
     {
       "title": "Recycling of silicon-rich agro-wastes by their combined application with phosphate solubilizing microbe to solubilize the native soil phosphorus in a sub-tropical Alfisol",
@@ -317,7 +317,7 @@
       "authors": "TK Das,YS Saharawat, R Bhattacharyya, S Sudhishri, KK Bandyopadhyay, AR ...",
       "venue": "Field Crops Research 215, 222-231, 2018",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:uWy0R8PweswC",
-      "citations": 203
+      "citations": 204
     },
     {
       "title": "Impacts of tillage and herbicide mixture on weed interference, agronomic productivity and profitability of a maize – wheat system in the North-western Indo-Gangetic Plains",
@@ -381,7 +381,7 @@
       "authors": "AI Oyeogbe, TK Das, KK Bandyopadhyay",
       "venue": "Archives of Agronomy and Soil Science 64 (12), 1635-1645, 2018",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:8gBurD7jEYQC",
-      "citations": 25
+      "citations": 26
     },
     {
       "title": "Invasive noxious weed management research in India with special reference to Cyperus rotundus, Eichhornia crassipes and Lantana camara",
@@ -808,6 +808,6 @@
       "citations": 26
     }
   ],
-  "updated_at": "2026-12-07T07:43:24+00:00",
+  "updated_at": "2026-12-08T10:43:13+00:00",
   "source": "SerpApi Google Scholar Author API"
 }
