@@ -2,7 +2,7 @@
   "profile_id": "wfz2In0AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=wfz2In0AAAAJ",
   "name": "Dr. T. K. Das Principal Scientist &Professor FNASc FNAAS FISA FISWS FSPPS Gold Medal (ISA & ISWS)",
-  "citations": 8956,
+  "citations": 8960,
   "h_index": 47,
   "i10_index": 171,
   "publication_count": 100,
@@ -85,7 +85,7 @@
       "authors": "Ghosh, Sonaka, Das, T.K.*, Nath, C.P., Bhatia A., Biswas D.R., Bandyopadhyay ...",
       "venue": "Weed Research 63 (4), 270-281. DOI: 10.1111/wre.12589, 2023",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:it4f3qIuXWYC",
-      "citations": 30
+      "citations": 32
     },
     {
       "title": "Synthesis and performance evaluation of novel bentonite-supported nanoscale zero valent iron for remediation of arsenic contaminated water and soil",
@@ -477,7 +477,7 @@
       "authors": "A Dey, BS Dwivedi, R Bhattacharyya, SP Datta, MC Meena, TK Das, ...",
       "venue": "Journal of the Indian Society of Soil science 64 (3), 246-254, 2016",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:BOlwja0KXvYC",
-      "citations": 75
+      "citations": 76
     },
     {
       "title": "Effects of conservation agriculture on crop productivity and water-use efficiency under an irrigated pigeonpea–wheat cropping system in the western Indo-Gangetic Plains",
@@ -808,6 +808,6 @@
       "citations": 26
     }
   ],
-  "updated_at": "2026-12-09T10:57:33+00:00",
+  "updated_at": "2026-12-10T14:11:15+00:00",
   "source": "SerpApi Google Scholar Author API"
 }
