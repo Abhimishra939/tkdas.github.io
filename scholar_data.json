@@ -2,7 +2,7 @@
   "profile_id": "wfz2In0AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=wfz2In0AAAAJ",
   "name": "Dr. T. K. Das Principal Scientist &Professor FNASc FNAAS FISA FISWS FSPPS Gold Medal (ISA & ISWS)",
-  "citations": 8960,
+  "citations": 8973,
   "h_index": 47,
   "i10_index": 171,
   "publication_count": 100,
@@ -21,7 +21,7 @@
       "authors": "Das,T.K., Behera,B., Nath,C.P., Ghosh,S., Sen,S., Raj,R., Ghosh,Sonaka ...",
       "venue": "Crop Protection 181, 106691, 2024",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:KKBjqD86ppkC",
-      "citations": 102
+      "citations": 104
     },
     {
       "title": "Modeling maize growth and nitrogen dynamics using CERES-Maize (DSSAT) under diverse nitrogen management options in a conservation agriculture-based maize-wheat system",
@@ -37,7 +37,7 @@
       "authors": "P Govindasamy, SK Muthusamy, M Bagavathiannan, J Mowrer, ...",
       "venue": "Frontiers in Plant Science 14, 1121073, 2023",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:hXZnTIgIr50C",
-      "citations": 700
+      "citations": 704
     },
     {
       "title": "Mechanisms of allelopathic interactions for sustainable weed management",
@@ -109,7 +109,7 @@
       "authors": "Sourav Ghosh, TK Das*, KS Rana, DR Biswas, DK Das, G Singh, R Bhattacharyya ...",
       "venue": "Soil and Tillage Research 223, 105445, 2022",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:wgKq3sYidysC",
-      "citations": 67
+      "citations": 68
     },
     {
       "title": "Integrated management enhances crop physiology and final yield in maize intercropped with blackgram in semiarid South Asia",
@@ -477,7 +477,7 @@
       "authors": "A Dey, BS Dwivedi, R Bhattacharyya, SP Datta, MC Meena, TK Das, ...",
       "venue": "Journal of the Indian Society of Soil science 64 (3), 246-254, 2016",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:BOlwja0KXvYC",
-      "citations": 76
+      "citations": 75
     },
     {
       "title": "Effects of conservation agriculture on crop productivity and water-use efficiency under an irrigated pigeonpea–wheat cropping system in the western Indo-Gangetic Plains",
@@ -525,7 +525,7 @@
       "authors": "R Bhattacharyya, TK Das, S Sudhishri, B Dudwal, AR Sharma, A Bhatia, ...",
       "venue": "European Journal of Agronomy 70, 11-21, 2015",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:SGW5VrABaM0C",
-      "citations": 229
+      "citations": 230
     },
     {
       "title": "Least limiting water range for two conservation agriculture cropping systems in India",
@@ -808,6 +808,6 @@
       "citations": 26
     }
   ],
-  "updated_at": "2026-12-11T14:46:31+00:00",
+  "updated_at": "2026-12-12T14:34:45+00:00",
   "source": "SerpApi Google Scholar Author API"
 }
