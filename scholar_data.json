@@ -2,7 +2,7 @@
   "profile_id": "wfz2In0AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=wfz2In0AAAAJ",
   "name": "Dr. T. K. Das Principal Scientist &Professor FNASc FNAAS FISA FISWS FSPPS Gold Medal (ISA & ISWS)",
-  "citations": 8973,
+  "citations": 8978,
   "h_index": 47,
   "i10_index": 171,
   "publication_count": 100,
@@ -37,7 +37,7 @@
       "authors": "P Govindasamy, SK Muthusamy, M Bagavathiannan, J Mowrer, ...",
       "venue": "Frontiers in Plant Science 14, 1121073, 2023",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:hXZnTIgIr50C",
-      "citations": 704
+      "citations": 706
     },
     {
       "title": "Mechanisms of allelopathic interactions for sustainable weed management",
@@ -93,7 +93,7 @@
       "authors": "MB Raza, SP Datta, D Golui, M Barman, TK Das, RN Sahoo, D Upadhyay, ...",
       "venue": "Molecules 28 (5), 2168, 2023",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:QYmifXMdJWgC",
-      "citations": 28
+      "citations": 29
     },
     {
       "title": "Indicators of soil quality and crop productivity assessment at a long‐term experiment site in the lower Indo‐Gangetic plains",
@@ -301,7 +301,7 @@
       "authors": "V Rai, P Pramanik, TK Das, P Aggarwal, R Bhattacharyya, P Krishnan, ...",
       "venue": "Soil and Tillage Research 190, 92-108, 2019",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:oH8HCDhqVGsC",
-      "citations": 39
+      "citations": 40
     },
     {
       "title": "Crop rotation and residue management effects on soil enzyme activities, glomalin and aggregate stability under zero tillage in the Indo-Gangetic Plains",
@@ -461,7 +461,7 @@
       "authors": "TK Das, AR Sharma, DS Rana, T Paul",
       "venue": "Modern Concepts of Agronomy. DS Rana, PK Ghosh, YS Shivay, G Singh (eds), 62-86, 2016",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:JdL-Xu2nR38C",
-      "citations": 205
+      "citations": 206
     },
     {
       "title": "Energy auditing of a maize–wheat–greengram cropping system under conventional and conservation agriculture in irrigated north-western Indo-Gangetic Plains",
@@ -808,6 +808,6 @@
       "citations": 26
     }
   ],
-  "updated_at": "2026-12-13T13:02:23+00:00",
+  "updated_at": "2026-12-14T13:43:45+00:00",
   "source": "SerpApi Google Scholar Author API"
 }
