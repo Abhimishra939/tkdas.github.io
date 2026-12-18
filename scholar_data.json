@@ -2,7 +2,7 @@
   "profile_id": "wfz2In0AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=wfz2In0AAAAJ",
   "name": "Dr. T. K. Das Principal Scientist &Professor FNASc FNAAS FISA FISWS FSPPS Gold Medal (ISA & ISWS)",
-  "citations": 8992,
+  "citations": 8995,
   "h_index": 47,
   "i10_index": 171,
   "publication_count": 100,
@@ -37,7 +37,7 @@
       "authors": "P Govindasamy, SK Muthusamy, M Bagavathiannan, J Mowrer, ...",
       "venue": "Frontiers in Plant Science 14, 1121073, 2023",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:hXZnTIgIr50C",
-      "citations": 707
+      "citations": 708
     },
     {
       "title": "Mechanisms of allelopathic interactions for sustainable weed management",
@@ -485,7 +485,7 @@
       "authors": "TK Das, KK Bandyopadhyay, R Bhattacharyya, S Sudhishri, AR Sharma, ...",
       "venue": "The Journal of Agricultural Science (Cambridge) 154 (8), 1327-1342, 2016",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:-6RzNnnwWf8C",
-      "citations": 72
+      "citations": 73
     },
     {
       "title": "Weed management in conservation agriculture systems",
@@ -629,7 +629,7 @@
       "authors": "M Younesabadi, TK Das, AR Sharma",
       "venue": "Indian Journal of Agronomy 58 (3), 372-378, 2013",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:uDGL6kOW6j0C",
-      "citations": 55
+      "citations": 56
     },
     {
       "title": "Methane and nitrous oxide emissions from soils under direct seeded rice",
@@ -808,6 +808,6 @@
       "citations": 26
     }
   ],
-  "updated_at": "2026-12-17T05:33:20+00:00",
+  "updated_at": "2026-12-18T04:57:58+00:00",
   "source": "SerpApi Google Scholar Author API"
 }
