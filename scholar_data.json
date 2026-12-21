@@ -2,7 +2,7 @@
   "profile_id": "wfz2In0AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=wfz2In0AAAAJ",
   "name": "Dr. T. K. Das Principal Scientist &Professor FNASc FNAAS FISA FISWS FSPPS Gold Medal (ISA & ISWS)",
-  "citations": 9012,
+  "citations": 9021,
   "h_index": 47,
   "i10_index": 171,
   "publication_count": 100,
@@ -37,7 +37,7 @@
       "authors": "P Govindasamy, SK Muthusamy, M Bagavathiannan, J Mowrer, ...",
       "venue": "Frontiers in Plant Science 14, 1121073, 2023",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:hXZnTIgIr50C",
-      "citations": 711
+      "citations": 716
     },
     {
       "title": "Mechanisms of allelopathic interactions for sustainable weed management",
@@ -461,7 +461,7 @@
       "authors": "TK Das, AR Sharma, DS Rana, T Paul",
       "venue": "Modern Concepts of Agronomy. DS Rana, PK Ghosh, YS Shivay, G Singh (eds), 62-86, 2016",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:JdL-Xu2nR38C",
-      "citations": 205
+      "citations": 207
     },
     {
       "title": "Energy auditing of a maize–wheat–greengram cropping system under conventional and conservation agriculture in irrigated north-western Indo-Gangetic Plains",
@@ -525,7 +525,7 @@
       "authors": "R Bhattacharyya, TK Das, S Sudhishri, B Dudwal, AR Sharma, A Bhatia, ...",
       "venue": "European Journal of Agronomy 70, 11-21, 2015",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:SGW5VrABaM0C",
-      "citations": 232
+      "citations": 233
     },
     {
       "title": "Least limiting water range for two conservation agriculture cropping systems in India",
@@ -733,7 +733,7 @@
       "authors": "Besufekad Tadesse, TK Das*, NT Yaduraju",
       "venue": "Weed Biology and Management 10 (3), 160-169, 2010",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:lgwcVrK6X84C",
-      "citations": 29
+      "citations": 30
     },
     {
       "title": "Weed Science: Basics and Applications",
@@ -741,7 +741,7 @@
       "authors": "TK Das",
       "venue": "Jain Brothers Publishers, New Delhi. 901p, 2008",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:e84hm74t-eoC",
-      "citations": 379
+      "citations": 380
     },
     {
       "title": "Integrated weed management for system productivity and economics in soybean (Glycine max)-wheat (Triticum aestivum) system",
@@ -808,6 +808,6 @@
       "citations": 26
     }
   ],
-  "updated_at": "2026-12-20T04:40:05+00:00",
+  "updated_at": "2026-12-21T05:09:07+00:00",
   "source": "SerpApi Google Scholar Author API"
 }
