@@ -2,7 +2,7 @@
   "profile_id": "wfz2In0AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=wfz2In0AAAAJ",
   "name": "Dr. T. K. Das Principal Scientist &Professor FNASc FNAAS FISA FISWS FSPPS Gold Medal (ISA & ISWS)",
-  "citations": 9031,
+  "citations": 9035,
   "h_index": 47,
   "i10_index": 171,
   "publication_count": 100,
@@ -29,7 +29,7 @@
       "authors": "K Kumar, CM Parihar, HS Nayak, DR Sena, S Godara, R Dhakar, K Patra, ...",
       "venue": "Scientific Reports 14 (1), 11743, 2024",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:EcS_2O1c4Q0C",
-      "citations": 45
+      "citations": 46
     },
     {
       "title": "Nitrogen use efficiency—a key to enhance crop productivity under a changing climate",
@@ -37,7 +37,7 @@
       "authors": "P Govindasamy, SK Muthusamy, M Bagavathiannan, J Mowrer, ...",
       "venue": "Frontiers in Plant Science 14, 1121073, 2023",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:hXZnTIgIr50C",
-      "citations": 720
+      "citations": 721
     },
     {
       "title": "Mechanisms of allelopathic interactions for sustainable weed management",
@@ -461,7 +461,7 @@
       "authors": "TK Das, AR Sharma, DS Rana, T Paul",
       "venue": "Modern Concepts of Agronomy. DS Rana, PK Ghosh, YS Shivay, G Singh (eds), 62-86, 2016",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:JdL-Xu2nR38C",
-      "citations": 205
+      "citations": 207
     },
     {
       "title": "Energy auditing of a maize–wheat–greengram cropping system under conventional and conservation agriculture in irrigated north-western Indo-Gangetic Plains",
@@ -808,6 +808,6 @@
       "citations": 26
     }
   ],
-  "updated_at": "2026-12-23T05:44:28+00:00",
+  "updated_at": "2026-12-24T05:47:44+00:00",
   "source": "SerpApi Google Scholar Author API"
 }
