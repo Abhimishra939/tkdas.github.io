@@ -2,7 +2,7 @@
   "profile_id": "wfz2In0AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=wfz2In0AAAAJ",
   "name": "Dr. T. K. Das Principal Scientist &Professor FNASc FNAAS FISA FISWS FSPPS Gold Medal (ISA & ISWS)",
-  "citations": 9051,
+  "citations": 9055,
   "h_index": 47,
   "i10_index": 171,
   "publication_count": 100,
@@ -21,7 +21,7 @@
       "authors": "Das,T.K., Behera,B., Nath,C.P., Ghosh,S., Sen,S., Raj,R., Ghosh,Sonaka ...",
       "venue": "Crop Protection 181, 106691, 2024",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:KKBjqD86ppkC",
-      "citations": 105
+      "citations": 106
     },
     {
       "title": "Modeling maize growth and nitrogen dynamics using CERES-Maize (DSSAT) under diverse nitrogen management options in a conservation agriculture-based maize-wheat system",
@@ -37,7 +37,7 @@
       "authors": "P Govindasamy, SK Muthusamy, M Bagavathiannan, J Mowrer, ...",
       "venue": "Frontiers in Plant Science 14, 1121073, 2023",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:hXZnTIgIr50C",
-      "citations": 722
+      "citations": 721
     },
     {
       "title": "Mechanisms of allelopathic interactions for sustainable weed management",
@@ -165,7 +165,7 @@
       "authors": "TK Das, CP Nath, S Das, S Biswas, R Bhattacharyya, S Sudhishri, R Raj, ...",
       "venue": "Field Crops Research 250, 107781, 2020",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:RVqaWcrwK10C",
-      "citations": 128
+      "citations": 129
     },
     {
       "title": "Zero -tillage and residue retention impact on soil aggregation and carbon stabilization within aggregates in subtropical India",
@@ -309,7 +309,7 @@
       "authors": "G Singh, R Bhattacharyya, TK Das, AR Sharma, A Ghosh, S Das, ...",
       "venue": "Soil and Tillage Research 184, 291-300., 2018",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:w7CBUyPWg-0C",
-      "citations": 227
+      "citations": 228
     },
     {
       "title": "Conservation agriculture effects on crop and water productivity, profitability and soil organic carbon accumulation under a maize-wheat cropping system in the North-western …",
@@ -413,7 +413,7 @@
       "authors": "CP Nath, TK Das, KS Rana, R Bhattacharyya, H Pathak, S Paul, ...",
       "venue": "Archives of Agronomy and Soil Science 63 (12), 1644-1660, 2017",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:AZju0d2GQJ0C",
-      "citations": 82
+      "citations": 83
     },
     {
       "title": "Weed and nitrogen management effects on weed infestation and crop productivity of wheat–mungbean sequence in conventional and conservation tillage practices",
@@ -808,6 +808,6 @@
       "citations": 26
     }
   ],
-  "updated_at": "2026-12-25T05:38:24+00:00",
+  "updated_at": "2026-12-26T05:33:31+00:00",
   "source": "SerpApi Google Scholar Author API"
 }
