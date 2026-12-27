@@ -2,7 +2,7 @@
   "profile_id": "wfz2In0AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=wfz2In0AAAAJ",
   "name": "Dr. T. K. Das Principal Scientist &Professor FNASc FNAAS FISA FISWS FSPPS Gold Medal (ISA & ISWS)",
-  "citations": 9055,
+  "citations": 9057,
   "h_index": 47,
   "i10_index": 171,
   "publication_count": 100,
@@ -37,7 +37,7 @@
       "authors": "P Govindasamy, SK Muthusamy, M Bagavathiannan, J Mowrer, ...",
       "venue": "Frontiers in Plant Science 14, 1121073, 2023",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:hXZnTIgIr50C",
-      "citations": 721
+      "citations": 722
     },
     {
       "title": "Mechanisms of allelopathic interactions for sustainable weed management",
@@ -181,7 +181,7 @@
       "authors": "JK Baghel, TK Das*, Pankaj, Irani Mukherjee, CP Nath, R Bhattacharyya ...",
       "venue": "Soil and Tillage Research 201, 104634, 2020",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:dMpQl7XwOw4C",
-      "citations": 99
+      "citations": 100
     },
     {
       "title": "Microbial consortia for sustaining productivity of non-legume crops: prospects and challenges",
@@ -741,7 +741,7 @@
       "authors": "TK Das",
       "venue": "Jain Brothers Publishers, New Delhi. 901p, 2008",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:e84hm74t-eoC",
-      "citations": 380
+      "citations": 379
     },
     {
       "title": "Integrated weed management for system productivity and economics in soybean (Glycine max)-wheat (Triticum aestivum) system",
@@ -808,6 +808,6 @@
       "citations": 26
     }
   ],
-  "updated_at": "2026-12-26T05:33:31+00:00",
+  "updated_at": "2026-12-27T05:24:16+00:00",
   "source": "SerpApi Google Scholar Author API"
 }
