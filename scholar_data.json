@@ -2,7 +2,7 @@
   "profile_id": "wfz2In0AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=wfz2In0AAAAJ",
   "name": "Dr. T. K. Das Principal Scientist &Professor FNASc FNAAS FISA FISWS FSPPS Gold Medal (ISA & ISWS)",
-  "citations": 9057,
+  "citations": 9068,
   "h_index": 47,
   "i10_index": 171,
   "publication_count": 100,
@@ -13,7 +13,7 @@
       "authors": "S Barman, R Bhattacharyya, C Singh, AC Rathore, V Singhal, DR Biswas, ...",
       "venue": "Frontiers in Environmental Science 13, 1568564, 2025",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:i6LplTXqhpIC",
-      "citations": 29
+      "citations": 30
     },
     {
       "title": "Herbicides use in crop production: An analysis of cost-benefit, non-target toxicities and environmental risks",
@@ -37,7 +37,7 @@
       "authors": "P Govindasamy, SK Muthusamy, M Bagavathiannan, J Mowrer, ...",
       "venue": "Frontiers in Plant Science 14, 1121073, 2023",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:hXZnTIgIr50C",
-      "citations": 722
+      "citations": 724
     },
     {
       "title": "Mechanisms of allelopathic interactions for sustainable weed management",
@@ -173,7 +173,7 @@
       "authors": "K Modak, DR Biswas, A Ghosh, P Pramanik, TK Das, S Das, S Kumar, P Krishnan ...",
       "venue": "Soil and Tillage Research 202, 104649, 2020",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:1Aeql8wG3wEC",
-      "citations": 104
+      "citations": 105
     },
     {
       "title": "Impacts of conservation agriculture and herbicides on weeds, nematodes, herbicide residue and productivity in direct-seeded rice",
@@ -253,7 +253,7 @@
       "authors": "TK Das, S Ghosh, CP Nath",
       "venue": "The Journal of Agricultural Science (Cambridge) 157 (7-8), 599-610., 2020",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:6pF0wJmtdfAC",
-      "citations": 28
+      "citations": 29
     },
     {
       "title": "Conservation agriculture had a strong impact on the sub-surface soil strength and root growth in wheat after a 7-year transition period",
@@ -405,7 +405,7 @@
       "authors": "P Aggarwal, R Bhattacharyya, AK Mishra, TK Das, J Šimůnek, P Pramanik, ...",
       "venue": "Agriculture, Ecosystems & Environment 240, 287-299, 2017",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:wSy_KLzO7YEC",
-      "citations": 88
+      "citations": 89
     },
     {
       "title": "Greenhouse gases emission, soil organic carbon and wheat yield as affected by tillage systems and nitrogen management practices",
@@ -461,7 +461,7 @@
       "authors": "TK Das, AR Sharma, DS Rana, T Paul",
       "venue": "Modern Concepts of Agronomy. DS Rana, PK Ghosh, YS Shivay, G Singh (eds), 62-86, 2016",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:JdL-Xu2nR38C",
-      "citations": 205
+      "citations": 207
     },
     {
       "title": "Energy auditing of a maize–wheat–greengram cropping system under conventional and conservation agriculture in irrigated north-western Indo-Gangetic Plains",
@@ -741,7 +741,7 @@
       "authors": "TK Das",
       "venue": "Jain Brothers Publishers, New Delhi. 901p, 2008",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:e84hm74t-eoC",
-      "citations": 379
+      "citations": 380
     },
     {
       "title": "Integrated weed management for system productivity and economics in soybean (Glycine max)-wheat (Triticum aestivum) system",
@@ -808,6 +808,6 @@
       "citations": 26
     }
   ],
-  "updated_at": "2026-12-28T05:53:23+00:00",
+  "updated_at": "2026-12-29T06:52:16+00:00",
   "source": "SerpApi Google Scholar Author API"
 }
