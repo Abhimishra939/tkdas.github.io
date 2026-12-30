@@ -2,7 +2,7 @@
   "profile_id": "wfz2In0AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=wfz2In0AAAAJ",
   "name": "Dr. T. K. Das Principal Scientist &Professor FNASc FNAAS FISA FISWS FSPPS Gold Medal (ISA & ISWS)",
-  "citations": 9068,
+  "citations": 9073,
   "h_index": 47,
   "i10_index": 171,
   "publication_count": 100,
@@ -309,7 +309,7 @@
       "authors": "G Singh, R Bhattacharyya, TK Das, AR Sharma, A Ghosh, S Das, ...",
       "venue": "Soil and Tillage Research 184, 291-300., 2018",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:w7CBUyPWg-0C",
-      "citations": 228
+      "citations": 229
     },
     {
       "title": "Conservation agriculture effects on crop and water productivity, profitability and soil organic carbon accumulation under a maize-wheat cropping system in the North-western …",
@@ -525,7 +525,7 @@
       "authors": "R Bhattacharyya, TK Das, S Sudhishri, B Dudwal, AR Sharma, A Bhatia, ...",
       "venue": "European Journal of Agronomy 70, 11-21, 2015",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:SGW5VrABaM0C",
-      "citations": 234
+      "citations": 235
     },
     {
       "title": "Least limiting water range for two conservation agriculture cropping systems in India",
@@ -808,6 +808,6 @@
       "citations": 26
     }
   ],
-  "updated_at": "2026-12-29T06:52:16+00:00",
+  "updated_at": "2026-12-30T05:55:29+00:00",
   "source": "SerpApi Google Scholar Author API"
 }
