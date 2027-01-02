@@ -2,7 +2,7 @@
   "profile_id": "wfz2In0AAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=wfz2In0AAAAJ",
   "name": "Dr. T. K. Das Principal Scientist &Professor FNASc FNAAS FISA FISWS FSPPS Gold Medal (ISA & ISWS)",
-  "citations": 9076,
+  "citations": 9082,
   "h_index": 47,
   "i10_index": 171,
   "publication_count": 100,
@@ -21,7 +21,7 @@
       "authors": "Das,T.K., Behera,B., Nath,C.P., Ghosh,S., Sen,S., Raj,R., Ghosh,Sonaka ...",
       "venue": "Crop Protection 181, 106691, 2024",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:KKBjqD86ppkC",
-      "citations": 106
+      "citations": 107
     },
     {
       "title": "Modeling maize growth and nitrogen dynamics using CERES-Maize (DSSAT) under diverse nitrogen management options in a conservation agriculture-based maize-wheat system",
@@ -181,7 +181,7 @@
       "authors": "JK Baghel, TK Das*, Pankaj, Irani Mukherjee, CP Nath, R Bhattacharyya ...",
       "venue": "Soil and Tillage Research 201, 104634, 2020",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:dMpQl7XwOw4C",
-      "citations": 100
+      "citations": 101
     },
     {
       "title": "Microbial consortia for sustaining productivity of non-legume crops: prospects and challenges",
@@ -189,7 +189,7 @@
       "authors": "B Behera, TK Das*, Rishi Raj, Sonaka Ghosh, Md Basit Raza, Suman Sen",
       "venue": "Agricultural Research 10 (1), 1-14, 2020",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:CMPXdcK5v8EC",
-      "citations": 92
+      "citations": 93
     },
     {
       "title": "The weed Orobanche: species distribution, diversity, biology and management",
@@ -333,7 +333,7 @@
       "authors": "A Mohammad, S Sudhishri, TK Das, M Singh, R Bhattacharyya, A Dass, ...",
       "venue": "Irrigation Science 36 (6), 381-393, 2018",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:Ei5r6KrKXVQC",
-      "citations": 74
+      "citations": 76
     },
     {
       "title": "Aggregate-associated N and global warming potential of conservation agriculture-based cropping of maize-wheat system in the north-western Indo-Gangetic Plains",
@@ -461,7 +461,7 @@
       "authors": "TK Das, AR Sharma, DS Rana, T Paul",
       "venue": "Modern Concepts of Agronomy. DS Rana, PK Ghosh, YS Shivay, G Singh (eds), 62-86, 2016",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wfz2In0AAAAJ&pagesize=100&citation_for_view=wfz2In0AAAAJ:JdL-Xu2nR38C",
-      "citations": 206
+      "citations": 205
     },
     {
       "title": "Energy auditing of a maize–wheat–greengram cropping system under conventional and conservation agriculture in irrigated north-western Indo-Gangetic Plains",
@@ -808,6 +808,6 @@
       "citations": 26
     }
   ],
-  "updated_at": "2027-01-01T06:24:50+00:00",
+  "updated_at": "2027-01-02T05:47:36+00:00",
   "source": "SerpApi Google Scholar Author API"
 }
